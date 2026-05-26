@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+:root {
+  --rk-dark: #1a3a2a;
+  --rk-darker: #0f2419;
+  --rk-em: #10b981;
+  --rk-em-light: #ecfdf5;
+  --rk-em-border: #6ee7b7;
+  --rk-em-dark: #065f46;
+  --rk-text: #14532d;
+  --rk-muted: #6b7280;
+  --rk-border: #d1fae5;
+  --rk-bg: #f0fdf4;
+  --rk-card: #ffffff;
+  --rk-topbar: #ffffff;
+  --rk-input: #f0fdf4;
+  --rk-switch-off: #d1d5db;
+  --rk-icon-off: #f3f4f6;
+}
+
+.dark {
+  --rk-em-light: rgba(16, 185, 129, 0.12);
+  --rk-em-border: rgba(16, 185, 129, 0.3);
+  --rk-em-dark: #6ee7b7;
+  --rk-text: #e2e8f0;
+  --rk-muted: #64748b;
+  --rk-border: rgba(255, 255, 255, 0.08);
+  --rk-bg: #0f172a;
+  --rk-card: #1e293b;
+  --rk-topbar: #1e293b;
+  --rk-input: #0f172a;
+  --rk-switch-off: #334155;
+  --rk-icon-off: #1e293b;
+}
